@@ -1,9 +1,9 @@
 {
   "features": {
     "ghcr.io/devcontainers-extra/features/npm-package:1": {
-      "version": "1.0.4",
-      "resolved": "ghcr.io/devcontainers-extra/features/npm-package@sha256:ee315c064588643e1178eec33275efa55739f43761fc965b95a5d05eed70c76d",
-      "integrity": "sha256:ee315c064588643e1178eec33275efa55739f43761fc965b95a5d05eed70c76d"
+      "version": "1.0.5",
+      "resolved": "ghcr.io/devcontainers-extra/features/npm-package@sha256:f82853fe962cd6127f2d1c9353d6057a9937ac315d836c6e14509f095daf9487",
+      "integrity": "sha256:f82853fe962cd6127f2d1c9353d6057a9937ac315d836c6e14509f095daf9487"
     },
     "ghcr.io/devcontainers-extra/features/typescript:2": {
       "version": "2.0.16",
@@ -11,9 +11,9 @@
       "integrity": "sha256:a6bb60b4e02edb858f22e18b691ac7223dd7dfb52708e84d887488e326bd48f5"
     },
     "ghcr.io/devcontainers/features/node:2": {
-      "version": "2.1.1",
-      "resolved": "ghcr.io/devcontainers/features/node@sha256:2a19d3b0b3879437637cfd292eb29fee0afcfbe6364e33db9afc4f80c5c1f956",
-      "integrity": "sha256:2a19d3b0b3879437637cfd292eb29fee0afcfbe6364e33db9afc4f80c5c1f956"
+      "version": "2.1.2",
+      "resolved": "ghcr.io/devcontainers/features/node@sha256:20ac718cc67e7999a9d3fbb8387f1a3a5d53ecbd41fe7c075ebadb8e9b431b17",
+      "integrity": "sha256:20ac718cc67e7999a9d3fbb8387f1a3a5d53ecbd41fe7c075ebadb8e9b431b17"
     }
   }
 }
